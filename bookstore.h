@@ -12,7 +12,11 @@ struct Book {
 class Bookstore {	
 public: 
 	Bookstore();
+	~Bookstore();
 	void addFirstBook(string /*title*/, string /*author*/, double /*price*/);
+	void addLastBook(string /*title*/, string /*author*/, double /*price*/);
+	void searchBook(string /*title*/) const;
+	void removeLastBook();
 private:
 	Book* firstBook;
 	int bookCount;
